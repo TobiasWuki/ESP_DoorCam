@@ -1,4 +1,3 @@
-
 ESP32-S3 Motion-Activated Door Cam
 
 A power-efficient MJPEG live stream server written in C++ for the ESP32-S3.
